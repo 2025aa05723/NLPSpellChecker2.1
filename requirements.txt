@@ -1,0 +1,6 @@
+flask>=3.0
+nltk>=3.8
+jellyfish>=1.0
+torch>=2.1
+transformers>=4.40
+pandas>=2.0

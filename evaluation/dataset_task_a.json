@@ -1,0 +1,278 @@
+[
+  {
+    "id": "A01",
+    "category": "non_word_errors",
+    "original": "The student will recieve the scholarship notification tomorrow.",
+    "expected": "The student will receive the scholarship notification tomorrow.",
+    "errors": [{"original": "recieve", "expected": ["receive"], "subtype": "transposition"}]
+  },
+  {
+    "id": "A02",
+    "category": "non_word_errors",
+    "original": "We need to seperate the training data from the validation set.",
+    "expected": "We need to separate the training data from the validation set.",
+    "errors": [{"original": "seperate", "expected": ["separate"], "subtype": "substitution"}]
+  },
+  {
+    "id": "A03",
+    "category": "non_word_errors",
+    "original": "Protecting the natural enviroment requires global cooperation.",
+    "expected": "Protecting the natural environment requires global cooperation.",
+    "errors": [{"original": "enviroment", "expected": ["environment"], "subtype": "deletion"}]
+  },
+  {
+    "id": "A04",
+    "category": "non_word_errors",
+    "original": "She definately wants to attend the research seminar.",
+    "expected": "She definitely wants to attend the research seminar.",
+    "errors": [{"original": "definately", "expected": ["definitely"], "subtype": "substitution"}]
+  },
+  {
+    "id": "A05",
+    "category": "non_word_errors",
+    "original": "Please answer the fone before the meeting begins.",
+    "expected": "Please answer the phone before the meeting begins.",
+    "errors": [{"original": "fone", "expected": ["phone"], "subtype": "phonetic"}]
+  },
+  {
+    "id": "A06",
+    "category": "non_word_errors",
+    "original": "The manual contains a clearr explanation of the setup.",
+    "expected": "The manual contains a clear explanation of the setup.",
+    "errors": [{"original": "clearr", "expected": ["clear"], "subtype": "insertion"}]
+  },
+  {
+    "id": "A07",
+    "category": "real_word_errors",
+    "original": "Their going to present the final project on Friday.",
+    "expected": "They're going to present the final project on Friday.",
+    "errors": [{"original": "Their", "expected": ["They're"], "subtype": "homophone_confusion"}]
+  },
+  {
+    "id": "A08",
+    "category": "real_word_errors",
+    "original": "The heavy rain had a negative affect on crop yields.",
+    "expected": "The heavy rain had a negative effect on crop yields.",
+    "errors": [{"original": "affect", "expected": ["effect"], "subtype": "homophone_confusion"}]
+  },
+  {
+    "id": "A09",
+    "category": "real_word_errors",
+    "original": "If we miss the train we might loose our reservation.",
+    "expected": "If we miss the train we might lose our reservation.",
+    "errors": [{"original": "loose", "expected": ["lose"], "subtype": "homophone_confusion"}]
+  },
+  {
+    "id": "A10",
+    "category": "real_word_errors",
+    "original": "Please send the signed contract form your corporate account.",
+    "expected": "Please send the signed contract from your corporate account.",
+    "errors": [{"original": "form", "expected": ["from"], "subtype": "transposition_realword"}]
+  },
+  {
+    "id": "A11",
+    "category": "real_word_errors",
+    "original": "I need to check weather the server is still responding.",
+    "expected": "I need to check whether the server is still responding.",
+    "errors": [{"original": "weather", "expected": ["whether"], "subtype": "homophone_confusion"}]
+  },
+  {
+    "id": "A12",
+    "category": "real_word_errors",
+    "original": "The students walked past the library to meat their advisor.",
+    "expected": "The students walked past the library to meet their advisor.",
+    "errors": [{"original": "meat", "expected": ["meet"], "subtype": "homophone_confusion"}]
+  },
+  {
+    "id": "A13",
+    "category": "multiple_errors",
+    "original": "Teh team completed the experment before the deadlne.",
+    "expected": "The team completed the experiment before the deadline.",
+    "errors": [
+      {"original": "Teh", "expected": ["The"], "subtype": "transposition"},
+      {"original": "experment", "expected": ["experiment"], "subtype": "deletion"},
+      {"original": "deadlne", "expected": ["deadline"], "subtype": "deletion"}
+    ]
+  },
+  {
+    "id": "A14",
+    "category": "multiple_errors",
+    "original": "They went too skool early to finish there assignment.",
+    "expected": "They went to school early to finish their assignment.",
+    "errors": [
+      {"original": "too", "expected": ["to"], "subtype": "real_word"},
+      {"original": "skool", "expected": ["school"], "subtype": "phonetic"},
+      {"original": "there", "expected": ["their"], "subtype": "real_word"}
+    ]
+  },
+  {
+    "id": "A15",
+    "category": "multiple_errors",
+    "original": "The enginer wrote a detaled documnt about the system.",
+    "expected": "The engineer wrote a detailed document about the system.",
+    "errors": [
+      {"original": "enginer", "expected": ["engineer"], "subtype": "deletion"},
+      {"original": "detaled", "expected": ["detailed"], "subtype": "deletion"},
+      {"original": "documnt", "expected": ["document"], "subtype": "deletion"}
+    ]
+  },
+  {
+    "id": "A16",
+    "category": "multiple_errors",
+    "original": "Please review your recomendation and submited the final versoin.",
+    "expected": "Please review your recommendation and submitted the final version.",
+    "errors": [
+      {"original": "recomendation", "expected": ["recommendation"], "subtype": "deletion"},
+      {"original": "submited", "expected": ["submitted"], "subtype": "deletion"},
+      {"original": "versoin", "expected": ["version"], "subtype": "transposition"}
+    ]
+  },
+  {
+    "id": "A17",
+    "category": "multiple_errors",
+    "original": "Our collaegue sent an importnt mesage yesterday morning.",
+    "expected": "Our colleague sent an important message yesterday morning.",
+    "errors": [
+      {"original": "collaegue", "expected": ["colleague"], "subtype": "transposition"},
+      {"original": "importnt", "expected": ["important"], "subtype": "deletion"},
+      {"original": "mesage", "expected": ["message"], "subtype": "deletion"}
+    ]
+  },
+  {
+    "id": "A18",
+    "category": "multiple_errors",
+    "original": "You'r report has a minor eror in the secnod table.",
+    "expected": "Your report has a minor error in the second table.",
+    "errors": [
+      {"original": "You'r", "expected": ["Your"], "subtype": "non_word"},
+      {"original": "eror", "expected": ["error"], "subtype": "deletion"},
+      {"original": "secnod", "expected": ["second"], "subtype": "transposition"}
+    ]
+  },
+  {
+    "id": "A19",
+    "category": "ambiguous_candidates",
+    "original": "She drank a hot cup of coffe while reading the news.",
+    "expected": "She drank a hot cup of coffee while reading the news.",
+    "errors": [{"original": "coffe", "expected": ["coffee"], "subtype": "ambiguous_nonword"}]
+  },
+  {
+    "id": "A20",
+    "category": "ambiguous_candidates",
+    "original": "The researcher wrote a thorough wort on climate change.",
+    "expected": "The researcher wrote a thorough work on climate change.",
+    "errors": [{"original": "wort", "expected": ["work"], "subtype": "ambiguous_real_or_nonword"}]
+  },
+  {
+    "id": "A21",
+    "category": "ambiguous_candidates",
+    "original": "Please svae the configuration file before closing the editor.",
+    "expected": "Please save the configuration file before closing the editor.",
+    "errors": [{"original": "svae", "expected": ["save"], "subtype": "ambiguous_transposition"}]
+  },
+  {
+    "id": "A22",
+    "category": "ambiguous_candidates",
+    "original": "The bakery sold fresh bred and warm pastries every morning.",
+    "expected": "The bakery sold fresh bread and warm pastries every morning.",
+    "errors": [{"original": "bred", "expected": ["bread"], "subtype": "ambiguous_realword"}]
+  },
+  {
+    "id": "A23",
+    "category": "ambiguous_candidates",
+    "original": "The chef sliced a large pice of chocolate cake for dessert.",
+    "expected": "The chef sliced a large piece of chocolate cake for dessert.",
+    "errors": [{"original": "pice", "expected": ["piece"], "subtype": "ambiguous_nonword"}]
+  },
+  {
+    "id": "A24",
+    "category": "ambiguous_candidates",
+    "original": "We analyzed the root cose of the network outage.",
+    "expected": "We analyzed the root cause of the network outage.",
+    "errors": [{"original": "cose", "expected": ["cause"], "subtype": "ambiguous_nonword"}]
+  },
+  {
+    "id": "A25",
+    "category": "proper_nouns_and_domain",
+    "original": "Dr. Sharma deployed PyTorch and BERT on Kubernetes in Bengaluru.",
+    "expected": "Dr. Sharma deployed PyTorch and BERT on Kubernetes in Bengaluru.",
+    "errors": []
+  },
+  {
+    "id": "A26",
+    "category": "proper_nouns_and_domain",
+    "original": "The HTTP API returns JSON payloads with low latency.",
+    "expected": "The HTTP API returns JSON payloads with low latency.",
+    "errors": []
+  },
+  {
+    "id": "A27",
+    "category": "proper_nouns_and_domain",
+    "original": "Ananya studied pharmacokinetics and bioavailability for immunotherapy trials.",
+    "expected": "Ananya studied pharmacokinetics and bioavailability for immunotherapy trials.",
+    "errors": []
+  },
+  {
+    "id": "A28",
+    "category": "proper_nouns_and_domain",
+    "original": "Our NLP pipeline applies tokenization, lemmatization, and TF-IDF weighting.",
+    "expected": "Our NLP pipeline applies tokenization, lemmatization, and TF-IDF weighting.",
+    "errors": []
+  },
+  {
+    "id": "A29",
+    "category": "proper_nouns_and_domain",
+    "original": "Prof. Karthik evaluated DistilBERT embeddings on SQL queries from Hyderabad.",
+    "expected": "Prof. Karthik evaluated DistilBERT embeddings on SQL queries from Hyderabad.",
+    "errors": []
+  },
+  {
+    "id": "A30",
+    "category": "proper_nouns_and_domain",
+    "original": "We use backpropagation with stochastic gradient regularization during training.",
+    "expected": "We use backpropagation with stochastic gradient regularization during training.",
+    "errors": []
+  },
+  {
+    "id": "A31",
+    "category": "correct_sentences",
+    "original": "The committee approved the annual budget during the afternoon session.",
+    "expected": "The committee approved the annual budget during the afternoon session.",
+    "errors": []
+  },
+  {
+    "id": "A32",
+    "category": "correct_sentences",
+    "original": "Careful experimental validation ensures reliable and reproducible results.",
+    "expected": "Careful experimental validation ensures reliable and reproducible results.",
+    "errors": []
+  },
+  {
+    "id": "A33",
+    "category": "correct_sentences",
+    "original": "Heavy rainfall delayed several flights at the international airport.",
+    "expected": "Heavy rainfall delayed several flights at the international airport.",
+    "errors": []
+  },
+  {
+    "id": "A34",
+    "category": "correct_sentences",
+    "original": "Students should verify their references before submitting the final report.",
+    "expected": "Students should verify their references before submitting the final report.",
+    "errors": []
+  },
+  {
+    "id": "A35",
+    "category": "correct_sentences",
+    "original": "Although the test was difficult, most participants performed very well.",
+    "expected": "Although the test was difficult, most participants performed very well.",
+    "errors": []
+  },
+  {
+    "id": "A36",
+    "category": "correct_sentences",
+    "original": "Modern language models capture rich contextual dependencies across sentences.",
+    "expected": "Modern language models capture rich contextual dependencies across sentences.",
+    "errors": []
+  }
+]

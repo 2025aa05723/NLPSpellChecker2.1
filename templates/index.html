@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Intelligent Grammar-Aware Spell Checker</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <div>
+        <h1>Intelligent Grammar-Aware Spell Checker</h1>
+        <p class="subtitle">
+          Damerau-Levenshtein &amp; Phonetic Candidate Generation + Interpolated N-gram, POS &amp; DistilBERT Contextual Ranking
+        </p>
+      </div>
+      <div class="mode-selector">
+        <label for="modeSelect">Pipeline Mode</label>
+        <select id="modeSelect">
+          <option value="task_a">Task A: Intelligent Spell Checker</option>
+          <option value="strategy_1">Task B Strategy 1: Spell &rarr; Grammar</option>
+          <option value="strategy_2">Task B Strategy 2: Grammar &rarr; Spell</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card input-card">
+      <div class="card-header">
+        <h2>Input Text (Multi-Sentence Supported)</h2>
+        <div class="presets">
+          <span class="preset-label">Presets:</span>
+          <button type="button" class="btn-chip" data-preset="multi">Multi-Sentence &amp; Context</button>
+          <button type="button" class="btn-chip" data-preset="domain">Domain &amp; Proper Nouns</button>
+          <button type="button" class="btn-chip" data-preset="realword">Real-Word Errors</button>
+          <button type="button" class="btn-chip" data-preset="grammar">Spell + Grammar Interaction</button>
+          <button type="button" class="btn-chip" data-preset="retain">Low-Evidence Retention</button>
+        </div>
+      </div>
+
+      <textarea id="inputText" rows="5" placeholder="Enter multiple sentences here to detect non-word errors, real-word contextual errors, protected domain terms, and grammar interactions..."></textarea>
+
+      <div class="action-bar">
+        <button id="checkBtn" type="button" class="btn-primary">Analyze Text</button>
+        <button id="acceptAllBtn" type="button" class="btn-secondary" disabled>Accept All Recommended</button>
+        <button id="rejectAllBtn" type="button" class="btn-secondary" disabled>Reject All (Keep Original)</button>
+        <button id="confirmTerminalBtn" type="button" class="btn-accent" disabled>Apply &amp; Log to Terminal</button>
+        <span id="statusBadge" class="status-badge">Ready</span>
+      </div>
+    </section>
+
+    <section class="workspace-grid">
+      <div class="card review-card">
+        <div class="card-header">
+          <h2>Interactive Error Highlighting</h2>
+          <div class="legend">
+            <span class="legend-item"><i class="dot dot-nonword"></i>Non-word</span>
+            <span class="legend-item"><i class="dot dot-realword"></i>Real-word</span>
+            <span class="legend-item"><i class="dot dot-protected"></i>Protected</span>
+            <span class="legend-item"><i class="dot dot-retained"></i>Retained</span>
+            <span class="legend-item"><i class="dot dot-accepted"></i>Accepted</span>
+          </div>
+        </div>
+        <div id="highlightedText" class="highlighted-area empty-state">
+          Submit text above to inspect detected errors, protected terms, and correction candidates.
+        </div>
+
+        <div id="grammarPanel" class="grammar-panel hidden">
+          <h3>Grammar Checker Findings</h3>
+          <ul id="grammarList"></ul>
+        </div>
+      </div>
+
+      <div class="card inspector-card">
+        <div class="card-header">
+          <h2>Candidate Ranking &amp; Explanation</h2>
+          <span id="flaggedCount" class="count-pill">0 flagged</span>
+        </div>
+        <div id="inspectorBody" class="inspector-body empty-state">
+          Click any highlighted token on the left to inspect its lexical, phonetic, and contextual ranking scores, or accept/reject/choose an alternative correction.
+        </div>
+      </div>
+    </section>
+
+    <section class="card comparison-card">
+      <div class="card-header">
+        <h2>Original vs. Corrected Text Comparison</h2>
+        <span class="hint">Also logged automatically to the Flask server terminal</span>
+      </div>
+      <div class="comparison-grid">
+        <div class="compare-box">
+          <h3>Original Text</h3>
+          <pre id="originalDisplay" class="text-display">—</pre>
+        </div>
+        <div id="intermediateBox" class="compare-box hidden">
+          <h3>Intermediate Output</h3>
+          <pre id="intermediateDisplay" class="text-display">—</pre>
+        </div>
+        <div class="compare-box">
+          <h3>Corrected Text (Live User Decisions)</h3>
+          <pre id="correctedDisplay" class="text-display corrected">—</pre>
+        </div>
+      </div>
+      <div id="baselineBox" class="baseline-strip hidden">
+        <strong>Conventional Edit-Distance Baseline Output:</strong>
+        <span id="baselineDisplay"></span>
+      </div>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

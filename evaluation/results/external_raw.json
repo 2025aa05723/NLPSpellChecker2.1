@@ -1,0 +1,1123 @@
+{
+  "languagetool": {
+    "The engineer will recieve the updated schedual tomorrow.": [
+      {
+        "message": "Possible spelling mistake found.",
+        "shortMessage": "Spelling mistake",
+        "replacements": [
+          {
+            "value": "receive"
+          },
+          {
+            "value": "relieve"
+          }
+        ],
+        "offset": 18,
+        "length": 7,
+        "context": {
+          "text": "The engineer will recieve the updated schedual tomorrow.",
+          "offset": 18,
+          "length": 7
+        },
+        "sentence": "The engineer will recieve the updated schedual tomorrow.",
+        "type": {
+          "typeName": "UnknownWord"
+        },
+        "rule": {
+          "id": "MORFOLOGIK_RULE_EN_US",
+          "description": "Possible spelling mistake",
+          "issueType": "misspelling",
+          "category": {
+            "id": "TYPOS",
+            "name": "Possible Typo"
+          },
+          "isPremium": false,
+          "confidence": 0.68
+        },
+        "ignoreForIncompleteSentence": false,
+        "contextForSureMatch": 0
+      },
+      {
+        "message": "Possible spelling mistake found.",
+        "shortMessage": "Spelling mistake",
+        "replacements": [
+          {
+            "value": "schedule"
+          },
+          {
+            "value": "schedular"
+          }
+        ],
+        "offset": 38,
+        "length": 8,
+        "context": {
+          "text": "The engineer will recieve the updated schedual tomorrow.",
+          "offset": 38,
+          "length": 8
+        },
+        "sentence": "The engineer will recieve the updated schedual tomorrow.",
+        "type": {
+          "typeName": "UnknownWord"
+        },
+        "rule": {
+          "id": "MORFOLOGIK_RULE_EN_US",
+          "description": "Possible spelling mistake",
+          "issueType": "misspelling",
+          "category": {
+            "id": "TYPOS",
+            "name": "Possible Typo"
+          },
+          "isPremium": false,
+          "confidence": 0.68
+        },
+        "ignoreForIncompleteSentence": false,
+        "contextForSureMatch": 0
+      }
+    ],
+    "Our team discused the projct timeline during the meeting.": [
+      {
+        "message": "Possible spelling mistake found.",
+        "shortMessage": "Spelling mistake",
+        "replacements": [
+          {
+            "value": "discussed",
+            "shortDescription": "past of 'discuss'"
+          },
+          {
+            "value": "disused"
+          },
+          {
+            "value": "discuses"
+          },
+          {
+            "value": "disc used"
+          }
+        ],
+        "offset": 9,
+        "length": 8,
+        "context": {
+          "text": "Our team discused the projct timeline during the meeting....",
+          "offset": 9,
+          "length": 8
+        },
+        "sentence": "Our team discused the projct timeline during the meeting.",
+        "type": {
+          "typeName": "UnknownWord"
+        },
+        "rule": {
+          "id": "MORFOLOGIK_RULE_EN_US",
+          "description": "Possible spelling mistake",
+          "issueType": "misspelling",
+          "category": {
+            "id": "TYPOS",
+            "name": "Possible Typo"
+          },
+          "isPremium": false,
+          "confidence": 0.68
+        },
+        "ignoreForIncompleteSentence": false,
+        "contextForSureMatch": 0
+      },
+      {
+        "message": "Possible spelling mistake found.",
+        "shortMessage": "Spelling mistake",
+        "replacements": [
+          {
+            "value": "project"
+          },
+          {
+            "value": "proact"
+          }
+        ],
+        "offset": 22,
+        "length": 6,
+        "context": {
+          "text": "Our team discused the projct timeline during the meeting.",
+          "offset": 22,
+          "length": 6
+        },
+        "sentence": "Our team discused the projct timeline during the meeting.",
+        "type": {
+          "typeName": "UnknownWord"
+        },
+        "rule": {
+          "id": "MORFOLOGIK_RULE_EN_US",
+          "description": "Possible spelling mistake",
+          "issueType": "misspelling",
+          "category": {
+            "id": "TYPOS",
+            "name": "Possible Typo"
+          },
+          "isPremium": false,
+          "confidence": 0.68
+        },
+        "ignoreForIncompleteSentence": false,
+        "contextForSureMatch": 0
+      }
+    ],
+    "Please send the documnet to the client before Friday.": [
+      {
+        "message": "Possible spelling mistake found.",
+        "shortMessage": "Spelling mistake",
+        "replacements": [
+          {
+            "value": "document"
+          }
+        ],
+        "offset": 16,
+        "length": 8,
+        "context": {
+          "text": "Please send the documnet to the client before Friday.",
+          "offset": 16,
+          "length": 8
+        },
+        "sentence": "Please send the documnet to the client before Friday.",
+        "type": {
+          "typeName": "UnknownWord"
+        },
+        "rule": {
+          "id": "MORFOLOGIK_RULE_EN_US",
+          "description": "Possible spelling mistake",
+          "issueType": "misspelling",
+          "category": {
+            "id": "TYPOS",
+            "name": "Possible Typo"
+          },
+          "isPremium": false,
+          "confidence": 0.68
+        },
+        "ignoreForIncompleteSentence": false,
+        "contextForSureMatch": 0
+      }
+    ],
+    "The comittee approved the new budjet for research.": [
+      {
+        "message": "Possible spelling mistake found.",
+        "shortMessage": "Spelling mistake",
+        "replacements": [
+          {
+            "value": "committee"
+          }
+        ],
+        "offset": 4,
+        "length": 8,
+        "context": {
+          "text": "The comittee approved the new budjet for research.",
+          "offset": 4,
+          "length": 8
+        },
+        "sentence": "The comittee approved the new budjet for research.",
+        "type": {
+          "typeName": "UnknownWord"
+        },
+        "rule": {
+          "id": "MORFOLOGIK_RULE_EN_US",
+          "description": "Possible spelling mistake",
+          "issueType": "misspelling",
+          "category": {
+            "id": "TYPOS",
+            "name": "Possible Typo"
+          },
+          "isPremium": false,
+          "confidence": 0.68
+        },
+        "ignoreForIncompleteSentence": false,
+        "contextForSureMatch": 0
+      },
+      {
+        "message": "Possible spelling mistake found.",
+        "shortMessage": "Spelling mistake",
+        "replacements": [
+          {
+            "value": "budget"
+          },
+          {
+            "value": "Budget"
+          },
+          {
+            "value": "bud jet"
+          }
+        ],
+        "offset": 30,
+        "length": 6,
+        "context": {
+          "text": "The comittee approved the new budjet for research.",
+          "offset": 30,
+          "length": 6
+        },
+        "sentence": "The comittee approved the new budjet for research.",
+        "type": {
+          "typeName": "UnknownWord"
+        },
+        "rule": {
+          "id": "MORFOLOGIK_RULE_EN_US",
+          "description": "Possible spelling mistake",
+          "issueType": "misspelling",
+          "category": {
+            "id": "TYPOS",
+            "name": "Possible Typo"
+          },
+          "isPremium": false,
+          "confidence": 0.68
+        },
+        "ignoreForIncompleteSentence": false,
+        "contextForSureMatch": 0
+      }
+    ],
+    "She go to the office every morning.": [
+      {
+        "message": "The pronoun ‘She’ is usually used with a third-person or a past tense verb.",
+        "shortMessage": "Agreement error",
+        "replacements": [
+          {
+            "value": "goes"
+          },
+          {
+            "value": "went"
+          }
+        ],
+        "offset": 4,
+        "length": 2,
+        "context": {
+          "text": "She go to the office every morning.",
+          "offset": 4,
+          "length": 2
+        },
+        "sentence": "She go to the office every morning.",
+        "type": {
+          "typeName": "Other"
+        },
+        "rule": {
+          "id": "HE_VERB_AGR",
+          "subId": "1",
+          "sourceFile": "grammar.xml",
+          "description": "Agreement error: Non-third person/past tense verb with 'he/she/it' or a pronoun",
+          "issueType": "grammar",
+          "urls": [
+            {
+              "value": "https://languagetool.org/insights/post/grammar-subject-verb-agreement/#1-singular-subjects-must-go-with-singular-verbs-and-plural-subjects-with-plural-verbs"
+            }
+          ],
+          "category": {
+            "id": "GRAMMAR",
+            "name": "Grammar"
+          },
+          "isPremium": false,
+          "confidence": 0.58
+        },
+        "ignoreForIncompleteSentence": true,
+        "contextForSureMatch": -1
+      }
+    ],
+    "He submitted a application for the internship.": [
+      {
+        "message": "Use “an” instead of ‘a’ if the following word starts with a vowel sound, e.g. ‘an article’, ‘an hour’.",
+        "shortMessage": "Wrong article",
+        "replacements": [
+          {
+            "value": "an"
+          }
+        ],
+        "offset": 13,
+        "length": 1,
+        "context": {
+          "text": "He submitted a application for the internship.",
+          "offset": 13,
+          "length": 1
+        },
+        "sentence": "He submitted a application for the internship.",
+        "type": {
+          "typeName": "Other"
+        },
+        "rule": {
+          "id": "EN_A_VS_AN",
+          "description": "Use of 'a' vs. 'an'",
+          "issueType": "misspelling",
+          "urls": [
+            {
+              "value": "https://languagetool.org/insights/post/indefinite-articles/"
+            }
+          ],
+          "category": {
+            "id": "MISC",
+            "name": "Miscellaneous"
+          },
+          "isPremium": false,
+          "confidence": 0.58
+        },
+        "ignoreForIncompleteSentence": false,
+        "contextForSureMatch": 1
+      }
+    ],
+    "The researchers are interested on natural language processing.": [],
+    "Yesterday the manager approve the final report.": [],
+    "The studnet have completed the assignmnet on time.": [
+      {
+        "message": "Possible spelling mistake found.",
+        "shortMessage": "Spelling mistake",
+        "replacements": [
+          {
+            "value": "student"
+          },
+          {
+            "value": "stud net"
+          }
+        ],
+        "offset": 4,
+        "length": 7,
+        "context": {
+          "text": "The studnet have completed the assignmnet on time.",
+          "offset": 4,
+          "length": 7
+        },
+        "sentence": "The studnet have completed the assignmnet on time.",
+        "type": {
+          "typeName": "UnknownWord"
+        },
+        "rule": {
+          "id": "MORFOLOGIK_RULE_EN_US",
+          "description": "Possible spelling mistake",
+          "issueType": "misspelling",
+          "category": {
+            "id": "TYPOS",
+            "name": "Possible Typo"
+          },
+          "isPremium": false,
+          "confidence": 0.68
+        },
+        "ignoreForIncompleteSentence": false,
+        "contextForSureMatch": 0
+      },
+      {
+        "message": "Possible spelling mistake found.",
+        "shortMessage": "Spelling mistake",
+        "replacements": [
+          {
+            "value": "assignment"
+          }
+        ],
+        "offset": 31,
+        "length": 10,
+        "context": {
+          "text": "The studnet have completed the assignmnet on time.",
+          "offset": 31,
+          "length": 10
+        },
+        "sentence": "The studnet have completed the assignmnet on time.",
+        "type": {
+          "typeName": "UnknownWord"
+        },
+        "rule": {
+          "id": "MORFOLOGIK_RULE_EN_US",
+          "description": "Possible spelling mistake",
+          "issueType": "misspelling",
+          "category": {
+            "id": "TYPOS",
+            "name": "Possible Typo"
+          },
+          "isPremium": false,
+          "confidence": 0.68
+        },
+        "ignoreForIncompleteSentence": false,
+        "contextForSureMatch": 0
+      }
+    ],
+    "She is a onest employee of the company.": [
+      {
+        "message": "Possible spelling mistake found.",
+        "shortMessage": "Spelling mistake",
+        "replacements": [
+          {
+            "value": "ones"
+          },
+          {
+            "value": "nest"
+          },
+          {
+            "value": "onset"
+          },
+          {
+            "value": "honest"
+          },
+          {
+            "value": "Nest"
+          },
+          {
+            "value": "ONUST"
+          },
+          {
+            "value": "o nest"
+          }
+        ],
+        "offset": 9,
+        "length": 5,
+        "context": {
+          "text": "She is a onest employee of the company.",
+          "offset": 9,
+          "length": 5
+        },
+        "sentence": "She is a onest employee of the company.",
+        "type": {
+          "typeName": "UnknownWord"
+        },
+        "rule": {
+          "id": "MORFOLOGIK_RULE_EN_US",
+          "description": "Possible spelling mistake",
+          "issueType": "misspelling",
+          "category": {
+            "id": "TYPOS",
+            "name": "Possible Typo"
+          },
+          "isPremium": false,
+          "confidence": 0.68
+        },
+        "ignoreForIncompleteSentence": false,
+        "contextForSureMatch": 0
+      }
+    ],
+    "Many employe was absent during the confrence.": [
+      {
+        "message": "Possible spelling mistake found.",
+        "shortMessage": "Spelling mistake",
+        "replacements": [
+          {
+            "value": "employed"
+          },
+          {
+            "value": "employee"
+          },
+          {
+            "value": "employ"
+          },
+          {
+            "value": "employer"
+          },
+          {
+            "value": "employs"
+          }
+        ],
+        "offset": 5,
+        "length": 7,
+        "context": {
+          "text": "Many employe was absent during the confrence.",
+          "offset": 5,
+          "length": 7
+        },
+        "sentence": "Many employe was absent during the confrence.",
+        "type": {
+          "typeName": "UnknownWord"
+        },
+        "rule": {
+          "id": "MORFOLOGIK_RULE_EN_US",
+          "description": "Possible spelling mistake",
+          "issueType": "misspelling",
+          "category": {
+            "id": "TYPOS",
+            "name": "Possible Typo"
+          },
+          "isPremium": false,
+          "confidence": 0.68
+        },
+        "ignoreForIncompleteSentence": false,
+        "contextForSureMatch": 0
+      },
+      {
+        "message": "Possible spelling mistake found.",
+        "shortMessage": "Spelling mistake",
+        "replacements": [
+          {
+            "value": "conference"
+          }
+        ],
+        "offset": 35,
+        "length": 9,
+        "context": {
+          "text": "Many employe was absent during the confrence.",
+          "offset": 35,
+          "length": 9
+        },
+        "sentence": "Many employe was absent during the confrence.",
+        "type": {
+          "typeName": "UnknownWord"
+        },
+        "rule": {
+          "id": "MORFOLOGIK_RULE_EN_US",
+          "description": "Possible spelling mistake",
+          "issueType": "misspelling",
+          "category": {
+            "id": "TYPOS",
+            "name": "Possible Typo"
+          },
+          "isPremium": false,
+          "confidence": 0.68
+        },
+        "ignoreForIncompleteSentence": false,
+        "contextForSureMatch": 0
+      }
+    ],
+    "Yesterday he writed a detaled report for the director.": [
+      {
+        "message": "The past tense of the verb “write” is “wrote”.",
+        "shortMessage": "",
+        "replacements": [
+          {
+            "value": "wrote",
+            "shortDescription": "past of 'write'"
+          }
+        ],
+        "offset": 13,
+        "length": 6,
+        "context": {
+          "text": "Yesterday he writed a detaled report for the director.",
+          "offset": 13,
+          "length": 6
+        },
+        "sentence": "Yesterday he writed a detaled report for the director.",
+        "type": {
+          "typeName": "Other"
+        },
+        "rule": {
+          "id": "WROTE",
+          "subId": "1",
+          "sourceFile": "grammar.xml",
+          "description": "writed (wrote)",
+          "issueType": "grammar",
+          "urls": [
+            {
+              "value": "https://www.merriam-webster.com/dictionary/write"
+            }
+          ],
+          "category": {
+            "id": "GRAMMAR",
+            "name": "Grammar"
+          },
+          "isPremium": false,
+          "confidence": 0.64
+        },
+        "ignoreForIncompleteSentence": false,
+        "contextForSureMatch": 0
+      },
+      {
+        "message": "Possible spelling mistake found.",
+        "shortMessage": "Spelling mistake",
+        "replacements": [
+          {
+            "value": "detailed"
+          },
+          {
+            "value": "petaled"
+          },
+          {
+            "value": "metaled"
+          }
+        ],
+        "offset": 22,
+        "length": 7,
+        "context": {
+          "text": "Yesterday he writed a detaled report for the director.",
+          "offset": 22,
+          "length": 7
+        },
+        "sentence": "Yesterday he writed a detaled report for the director.",
+        "type": {
+          "typeName": "UnknownWord"
+        },
+        "rule": {
+          "id": "MORFOLOGIK_RULE_EN_US",
+          "description": "Possible spelling mistake",
+          "issueType": "misspelling",
+          "category": {
+            "id": "TYPOS",
+            "name": "Possible Typo"
+          },
+          "isPremium": false,
+          "confidence": 0.68
+        },
+        "ignoreForIncompleteSentence": false,
+        "contextForSureMatch": 0
+      }
+    ],
+    "The two analyst has finised the reveiw.": [
+      {
+        "message": "Possible spelling mistake found.",
+        "shortMessage": "Spelling mistake",
+        "replacements": [
+          {
+            "value": "finished"
+          },
+          {
+            "value": "finises"
+          }
+        ],
+        "offset": 20,
+        "length": 7,
+        "context": {
+          "text": "The two analyst has finised the reveiw.",
+          "offset": 20,
+          "length": 7
+        },
+        "sentence": "The two analyst has finised the reveiw.",
+        "type": {
+          "typeName": "UnknownWord"
+        },
+        "rule": {
+          "id": "MORFOLOGIK_RULE_EN_US",
+          "description": "Possible spelling mistake",
+          "issueType": "misspelling",
+          "category": {
+            "id": "TYPOS",
+            "name": "Possible Typo"
+          },
+          "isPremium": false,
+          "confidence": 0.68
+        },
+        "ignoreForIncompleteSentence": false,
+        "contextForSureMatch": 0
+      },
+      {
+        "message": "Possible spelling mistake found.",
+        "shortMessage": "Spelling mistake",
+        "replacements": [
+          {
+            "value": "review",
+            "shortDescription": "critique"
+          },
+          {
+            "value": "Reval"
+          }
+        ],
+        "offset": 32,
+        "length": 6,
+        "context": {
+          "text": "The two analyst has finised the reveiw.",
+          "offset": 32,
+          "length": 6
+        },
+        "sentence": "The two analyst has finised the reveiw.",
+        "type": {
+          "typeName": "UnknownWord"
+        },
+        "rule": {
+          "id": "MORFOLOGIK_RULE_EN_US",
+          "description": "Possible spelling mistake",
+          "issueType": "misspelling",
+          "category": {
+            "id": "TYPOS",
+            "name": "Possible Typo"
+          },
+          "isPremium": false,
+          "confidence": 0.68
+        },
+        "ignoreForIncompleteSentence": false,
+        "contextForSureMatch": 0
+      }
+    ],
+    "The new policy will effects all employees.": [
+      {
+        "message": "The modal verb ‘will’ requires the verb’s base form.",
+        "shortMessage": "Grammatical problem: use the base form",
+        "replacements": [
+          {
+            "value": "effect",
+            "shortDescription": "outcome, result"
+          }
+        ],
+        "offset": 20,
+        "length": 7,
+        "context": {
+          "text": "The new policy will effects all employees.",
+          "offset": 20,
+          "length": 7
+        },
+        "sentence": "The new policy will effects all employees.",
+        "type": {
+          "typeName": "Other"
+        },
+        "rule": {
+          "id": "MD_BASEFORM",
+          "subId": "3",
+          "sourceFile": "grammar.xml",
+          "description": "Non-infinitive verb after modal verbs",
+          "issueType": "grammar",
+          "category": {
+            "id": "GRAMMAR",
+            "name": "Grammar"
+          },
+          "isPremium": false,
+          "confidence": 0.66
+        },
+        "ignoreForIncompleteSentence": true,
+        "contextForSureMatch": -1
+      }
+    ],
+    "He has wrote three articles this year.": [
+      {
+        "message": "It appears that the past participle should be used here.",
+        "shortMessage": "Possible agreement error",
+        "replacements": [
+          {
+            "value": "written"
+          }
+        ],
+        "offset": 7,
+        "length": 5,
+        "context": {
+          "text": "He has wrote three articles this year.",
+          "offset": 7,
+          "length": 5
+        },
+        "sentence": "He has wrote three articles this year.",
+        "type": {
+          "typeName": "Other"
+        },
+        "rule": {
+          "id": "HAVE_PART_AGREEMENT",
+          "subId": "1",
+          "sourceFile": "grammar.xml",
+          "description": "Agreement: 'have' + past/present tense",
+          "issueType": "grammar",
+          "urls": [
+            {
+              "value": "https://languagetool.org/insights/post/to-have-grammar/"
+            }
+          ],
+          "category": {
+            "id": "GRAMMAR",
+            "name": "Grammar"
+          },
+          "isPremium": false,
+          "confidence": 0.57
+        },
+        "ignoreForIncompleteSentence": true,
+        "contextForSureMatch": -1
+      }
+    ],
+    "Their going to present the results tomorrow.": [],
+    "She is more faster than her colleagues.": [
+      {
+        "message": "Use only “faster” (without ‘more’) when you use the comparative.",
+        "shortMessage": "Grammatical problem: unnecessary ‘more’",
+        "replacements": [
+          {
+            "value": "faster"
+          }
+        ],
+        "offset": 7,
+        "length": 11,
+        "context": {
+          "text": "She is more faster than her colleagues.",
+          "offset": 7,
+          "length": 11
+        },
+        "sentence": "She is more faster than her colleagues.",
+        "type": {
+          "typeName": "Other"
+        },
+        "rule": {
+          "id": "MOST_COMPARATIVE",
+          "subId": "2",
+          "sourceFile": "grammar.xml",
+          "description": "No 'more' or 'most' before comparatives",
+          "issueType": "grammar",
+          "category": {
+            "id": "GRAMMAR",
+            "name": "Grammar"
+          },
+          "isPremium": false,
+          "confidence": 0.63
+        },
+        "ignoreForIncompleteSentence": true,
+        "contextForSureMatch": 5
+      }
+    ],
+    "I am interesting in learning data science.": [
+      {
+        "message": "Did you mean “interested”?",
+        "shortMessage": "",
+        "replacements": [
+          {
+            "value": "interested"
+          }
+        ],
+        "offset": 5,
+        "length": 11,
+        "context": {
+          "text": "I am interesting in learning data science.",
+          "offset": 5,
+          "length": 11
+        },
+        "sentence": "I am interesting in learning data science.",
+        "type": {
+          "typeName": "Other"
+        },
+        "rule": {
+          "id": "BE_INTEREST_IN",
+          "subId": "1",
+          "sourceFile": "grammar.xml",
+          "description": "be interesting (interested) in",
+          "issueType": "grammar",
+          "category": {
+            "id": "GRAMMAR",
+            "name": "Grammar"
+          },
+          "isPremium": false,
+          "confidence": 0.43
+        },
+        "ignoreForIncompleteSentence": true,
+        "contextForSureMatch": 9
+      }
+    ],
+    "Every students have submitted the form.": [
+      {
+        "message": "Use a singular noun after the quantifier ‘Every’, or change it to “all”.",
+        "shortMessage": "Possible agreement error",
+        "replacements": [
+          {
+            "value": "All students"
+          },
+          {
+            "value": "Each of the students"
+          },
+          {
+            "value": "Every student"
+          }
+        ],
+        "offset": 0,
+        "length": 14,
+        "context": {
+          "text": "Every students have submitted the form.",
+          "offset": 0,
+          "length": 14
+        },
+        "sentence": "Every students have submitted the form.",
+        "type": {
+          "typeName": "Other"
+        },
+        "rule": {
+          "id": "EACH_EVERY_NNS",
+          "subId": "2",
+          "sourceFile": "grammar.xml",
+          "description": "'each' or 'every' with plural nouns",
+          "issueType": "grammar",
+          "urls": [
+            {
+              "value": "http://www.grammaring.com/determiners-with-countable-and-uncountable-nouns-some-any-no-many-much-few-little-etc"
+            }
+          ],
+          "category": {
+            "id": "GRAMMAR",
+            "name": "Grammar"
+          },
+          "isPremium": false,
+          "confidence": 0.58
+        },
+        "ignoreForIncompleteSentence": true,
+        "contextForSureMatch": -1
+      }
+    ],
+    "She have finish the report.": [
+      {
+        "message": "The pronoun ‘She’ is usually used with a third-person or a past tense verb.",
+        "shortMessage": "Agreement error",
+        "replacements": [
+          {
+            "value": "has",
+            "shortDescription": "form of 'have'"
+          },
+          {
+            "value": "had",
+            "shortDescription": "past of 'have'"
+          }
+        ],
+        "offset": 4,
+        "length": 4,
+        "context": {
+          "text": "She have finish the report.",
+          "offset": 4,
+          "length": 4
+        },
+        "sentence": "She have finish the report.",
+        "type": {
+          "typeName": "Other"
+        },
+        "rule": {
+          "id": "HE_VERB_AGR",
+          "subId": "1",
+          "sourceFile": "grammar.xml",
+          "description": "Agreement error: Non-third person/past tense verb with 'he/she/it' or a pronoun",
+          "issueType": "grammar",
+          "urls": [
+            {
+              "value": "https://languagetool.org/insights/post/grammar-subject-verb-agreement/#1-singular-subjects-must-go-with-singular-verbs-and-plural-subjects-with-plural-verbs"
+            }
+          ],
+          "category": {
+            "id": "GRAMMAR",
+            "name": "Grammar"
+          },
+          "isPremium": false,
+          "confidence": 0.58
+        },
+        "ignoreForIncompleteSentence": true,
+        "contextForSureMatch": -1
+      },
+      {
+        "message": "The inflection of the verb “finish” seems to be incorrect here.",
+        "shortMessage": "",
+        "replacements": [
+          {
+            "value": "finished"
+          },
+          {
+            "value": "been finishing"
+          },
+          {
+            "value": "to finish"
+          }
+        ],
+        "offset": 9,
+        "length": 6,
+        "context": {
+          "text": "She have finish the report.",
+          "offset": 9,
+          "length": 6
+        },
+        "sentence": "She have finish the report.",
+        "type": {
+          "typeName": "Other"
+        },
+        "rule": {
+          "id": "PRP_HAVE_VB",
+          "subId": "1",
+          "sourceFile": "grammar.xml",
+          "description": "He has uses (used) the switch",
+          "issueType": "grammar",
+          "category": {
+            "id": "GRAMMAR",
+            "name": "Grammar"
+          },
+          "isPremium": false,
+          "confidence": 0.69
+        },
+        "ignoreForIncompleteSentence": true,
+        "contextForSureMatch": -1
+      }
+    ],
+    "The datas shows a clear trend.": [
+      {
+        "message": "Possible spelling mistake found.",
+        "shortMessage": "Spelling mistake",
+        "replacements": [
+          {
+            "value": "data"
+          },
+          {
+            "value": "dates"
+          },
+          {
+            "value": "DATAR"
+          },
+          {
+            "value": "Damas"
+          },
+          {
+            "value": "ratas"
+          }
+        ],
+        "offset": 4,
+        "length": 5,
+        "context": {
+          "text": "The datas shows a clear trend.",
+          "offset": 4,
+          "length": 5
+        },
+        "sentence": "The datas shows a clear trend.",
+        "type": {
+          "typeName": "UnknownWord"
+        },
+        "rule": {
+          "id": "MORFOLOGIK_RULE_EN_US",
+          "description": "Possible spelling mistake",
+          "issueType": "misspelling",
+          "category": {
+            "id": "TYPOS",
+            "name": "Possible Typo"
+          },
+          "isPremium": false,
+          "confidence": 0.68
+        },
+        "ignoreForIncompleteSentence": false,
+        "contextForSureMatch": 0
+      }
+    ],
+    "We discussed about the problem in the meeting.": [
+      {
+        "message": "Did you mean simply “discussed the”? You do not need the word “about” here.",
+        "shortMessage": "Collocation error",
+        "replacements": [
+          {
+            "value": "discussed the"
+          }
+        ],
+        "offset": 3,
+        "length": 19,
+        "context": {
+          "text": "We discussed about the problem in the meeting.",
+          "offset": 3,
+          "length": 19
+        },
+        "sentence": "We discussed about the problem in the meeting.",
+        "type": {
+          "typeName": "Other"
+        },
+        "rule": {
+          "id": "MENTION_ABOUT",
+          "subId": "151",
+          "sourceFile": "grammar.xml",
+          "description": "Collocation: consider (about)",
+          "issueType": "grammar",
+          "category": {
+            "id": "COLLOCATIONS",
+            "name": "Collocations"
+          },
+          "isPremium": false,
+          "confidence": 0.58
+        },
+        "ignoreForIncompleteSentence": false,
+        "contextForSureMatch": 0
+      }
+    ],
+    "The analysts have reviewed the quarterly financial report.": [],
+    "Dr. Sharma presented an honest assessment of the BERT model.": [],
+    "Each student receives a certificate after completing the course.": [],
+    "The data were collected from two hospitals in Chennai last year.": []
+  },
+  "t5": {
+    "The engineer will recieve the updated schedual tomorrow.": "The engineer will receive the updated schedule tomorrow.",
+    "Our team discused the projct timeline during the meeting.": "Our team discussed the project timeline during the meeting.",
+    "Please send the documnet to the client before Friday.": "Please send the document to the client before Friday.",
+    "The comittee approved the new budjet for research.": "The committee approved the new budget for research.",
+    "She go to the office every morning.": "She goes to the office every morning.",
+    "He submitted a application for the internship.": "He submitted an application for the internship.",
+    "The researchers are interested on natural language processing.": "The researchers are interested in natural language processing.",
+    "Yesterday the manager approve the final report.": "Yesterday, the manager approved the final report.",
+    "The studnet have completed the assignmnet on time.": "The students have completed the assignment on time.",
+    "She is a onest employee of the company.": "She is an honest employee of the company.",
+    "Many employe was absent during the confrence.": "Many employees were absent during the conference.",
+    "Yesterday he writed a detaled report for the director.": "Yesterday he wrote a detailed report for the director.",
+    "The two analyst has finised the reveiw.": "The two analysts have refined the revision.",
+    "The new policy will effects all employees.": "The new policy will affect all employees.",
+    "He has wrote three articles this year.": "He has written three articles this year.",
+    "Their going to present the results tomorrow.": "They are going to present the results tomorrow.",
+    "She is more faster than her colleagues.": "She is more fast than her colleagues.",
+    "I am interesting in learning data science.": "I am interested in learning data science.",
+    "Every students have submitted the form.": "Every student has submitted the form.",
+    "She have finish the report.": "She has finished the report.",
+    "The datas shows a clear trend.": "The data shows a clear trend.",
+    "We discussed about the problem in the meeting.": "We discussed the problem in the meeting.",
+    "The analysts have reviewed the quarterly financial report.": "The analysts have reviewed the quarterly financial report.",
+    "Dr. Sharma presented an honest assessment of the BERT model.": "Dr. Sharma presented an honest assessment of the BERT model.",
+    "Each student receives a certificate after completing the course.": "Each student receives a certificate after completing the course.",
+    "The data were collected from two hospitals in Chennai last year.": "The data were collected from two hospitals in Chennai last year."
+  }
+}

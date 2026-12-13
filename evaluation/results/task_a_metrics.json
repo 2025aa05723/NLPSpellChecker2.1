@@ -1,0 +1,195 @@
+{
+  "dataset_size": 36,
+  "proposed": {
+    "overall": {
+      "TP": 36,
+      "FP": 0,
+      "FN": 0,
+      "TN": 296,
+      "Correct_Fixes": 32,
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1": 1.0,
+      "Correction_Accuracy": 0.8889,
+      "False_Correction_Rate": 0.0,
+      "Sentence_Exact_Match": 0.8889,
+      "Model": "Proposed (Hybrid Contextual)"
+    },
+    "by_category": {
+      "non_word_errors": {
+        "TP": 6,
+        "FP": 0,
+        "FN": 0,
+        "TN": 45,
+        "Correct_Fixes": 5,
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1": 1.0,
+        "Correction_Accuracy": 0.8333,
+        "False_Correction_Rate": 0.0,
+        "Sentence_Exact_Match": 0.8333
+      },
+      "real_word_errors": {
+        "TP": 6,
+        "FP": 0,
+        "FN": 0,
+        "TN": 52,
+        "Correct_Fixes": 6,
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1": 1.0,
+        "Correction_Accuracy": 1.0,
+        "False_Correction_Rate": 0.0,
+        "Sentence_Exact_Match": 1.0
+      },
+      "multiple_errors": {
+        "TP": 18,
+        "FP": 0,
+        "FN": 0,
+        "TN": 35,
+        "Correct_Fixes": 16,
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1": 1.0,
+        "Correction_Accuracy": 0.8889,
+        "False_Correction_Rate": 0.0,
+        "Sentence_Exact_Match": 0.6667
+      },
+      "ambiguous_candidates": {
+        "TP": 6,
+        "FP": 0,
+        "FN": 0,
+        "TN": 53,
+        "Correct_Fixes": 5,
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1": 1.0,
+        "Correction_Accuracy": 0.8333,
+        "False_Correction_Rate": 0.0,
+        "Sentence_Exact_Match": 0.8333
+      },
+      "proper_nouns_and_domain": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "TN": 55,
+        "Correct_Fixes": 0,
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1": 1.0,
+        "Correction_Accuracy": 1.0,
+        "False_Correction_Rate": 0.0,
+        "Sentence_Exact_Match": 1.0
+      },
+      "correct_sentences": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "TN": 56,
+        "Correct_Fixes": 0,
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1": 1.0,
+        "Correction_Accuracy": 1.0,
+        "False_Correction_Rate": 0.0,
+        "Sentence_Exact_Match": 1.0
+      }
+    }
+  },
+  "baseline": {
+    "overall": {
+      "TP": 26,
+      "FP": 3,
+      "FN": 10,
+      "TN": 293,
+      "Correct_Fixes": 21,
+      "Precision": 0.8966,
+      "Recall": 0.7222,
+      "F1": 0.8,
+      "Correction_Accuracy": 0.5833,
+      "False_Correction_Rate": 0.0101,
+      "Sentence_Exact_Match": 0.5556,
+      "Model": "Baseline (Edit-Dist + Freq)"
+    },
+    "by_category": {
+      "non_word_errors": {
+        "TP": 6,
+        "FP": 0,
+        "FN": 0,
+        "TN": 45,
+        "Correct_Fixes": 5,
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1": 1.0,
+        "Correction_Accuracy": 0.8333,
+        "False_Correction_Rate": 0.0,
+        "Sentence_Exact_Match": 0.8333
+      },
+      "real_word_errors": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 6,
+        "TN": 52,
+        "Correct_Fixes": 0,
+        "Precision": 1.0,
+        "Recall": 0.0,
+        "F1": 0.0,
+        "Correction_Accuracy": 0.0,
+        "False_Correction_Rate": 0.0,
+        "Sentence_Exact_Match": 0.0
+      },
+      "multiple_errors": {
+        "TP": 16,
+        "FP": 0,
+        "FN": 2,
+        "TN": 35,
+        "Correct_Fixes": 14,
+        "Precision": 1.0,
+        "Recall": 0.8889,
+        "F1": 0.9412,
+        "Correction_Accuracy": 0.7778,
+        "False_Correction_Rate": 0.0,
+        "Sentence_Exact_Match": 0.6667
+      },
+      "ambiguous_candidates": {
+        "TP": 4,
+        "FP": 0,
+        "FN": 2,
+        "TN": 53,
+        "Correct_Fixes": 2,
+        "Precision": 1.0,
+        "Recall": 0.6667,
+        "F1": 0.8,
+        "Correction_Accuracy": 0.3333,
+        "False_Correction_Rate": 0.0,
+        "Sentence_Exact_Match": 0.3333
+      },
+      "proper_nouns_and_domain": {
+        "TP": 0,
+        "FP": 3,
+        "FN": 0,
+        "TN": 52,
+        "Correct_Fixes": 0,
+        "Precision": 0.0,
+        "Recall": 1.0,
+        "F1": 0.0,
+        "Correction_Accuracy": 1.0,
+        "False_Correction_Rate": 0.0545,
+        "Sentence_Exact_Match": 0.5
+      },
+      "correct_sentences": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "TN": 56,
+        "Correct_Fixes": 0,
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "F1": 1.0,
+        "Correction_Accuracy": 1.0,
+        "False_Correction_Rate": 0.0,
+        "Sentence_Exact_Match": 1.0
+      }
+    }
+  }
+}

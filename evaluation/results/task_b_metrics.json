@@ -1,0 +1,415 @@
+{
+  "dataset_size": 26,
+  "systems": {
+    "Task A spell checker only": {
+      "overall": {
+        "System": "Task A spell checker only",
+        "Gold_Edits": 36,
+        "Correct_Fixes": 17,
+        "False_Changes": 1,
+        "Detection_Recall": 0.5833,
+        "Correction_Accuracy": 0.4722,
+        "False_Correction_Rate": 0.0061,
+        "Sentence_Correctness": 0.4615
+      },
+      "by_category": {
+        "spelling_only": {
+          "Gold_Edits": 7,
+          "Correct_Fixes": 7,
+          "False_Changes": 0,
+          "Detection_Recall": 1.0,
+          "Correction_Accuracy": 1.0,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 1.0
+        },
+        "grammar_only": {
+          "Gold_Edits": 4,
+          "Correct_Fixes": 1,
+          "False_Changes": 0,
+          "Detection_Recall": 0.25,
+          "Correction_Accuracy": 0.25,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 0.25
+        },
+        "spelling_and_grammar": {
+          "Gold_Edits": 14,
+          "Correct_Fixes": 6,
+          "False_Changes": 1,
+          "Detection_Recall": 0.6429,
+          "Correction_Accuracy": 0.4286,
+          "False_Correction_Rate": 0.04,
+          "Sentence_Correctness": 0.2
+        },
+        "correct_word_wrong_context": {
+          "Gold_Edits": 5,
+          "Correct_Fixes": 1,
+          "False_Changes": 0,
+          "Detection_Recall": 0.4,
+          "Correction_Accuracy": 0.2,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 0.2
+        },
+        "multiple_valid_corrections": {
+          "Gold_Edits": 6,
+          "Correct_Fixes": 2,
+          "False_Changes": 0,
+          "Detection_Recall": 0.3333,
+          "Correction_Accuracy": 0.3333,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 0.25
+        },
+        "correct": {
+          "Gold_Edits": 0,
+          "Correct_Fixes": 0,
+          "False_Changes": 0,
+          "Detection_Recall": 1.0,
+          "Correction_Accuracy": 1.0,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 1.0
+        }
+      }
+    },
+    "Grammar checker only": {
+      "overall": {
+        "System": "Grammar checker only",
+        "Gold_Edits": 36,
+        "Correct_Fixes": 9,
+        "False_Changes": 1,
+        "Detection_Recall": 0.2778,
+        "Correction_Accuracy": 0.25,
+        "False_Correction_Rate": 0.0061,
+        "Sentence_Correctness": 0.3462
+      },
+      "by_category": {
+        "spelling_only": {
+          "Gold_Edits": 7,
+          "Correct_Fixes": 0,
+          "False_Changes": 1,
+          "Detection_Recall": 0.0,
+          "Correction_Accuracy": 0.0,
+          "False_Correction_Rate": 0.037,
+          "Sentence_Correctness": 0.0
+        },
+        "grammar_only": {
+          "Gold_Edits": 4,
+          "Correct_Fixes": 4,
+          "False_Changes": 0,
+          "Detection_Recall": 1.0,
+          "Correction_Accuracy": 1.0,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 1.0
+        },
+        "spelling_and_grammar": {
+          "Gold_Edits": 14,
+          "Correct_Fixes": 2,
+          "False_Changes": 0,
+          "Detection_Recall": 0.2143,
+          "Correction_Accuracy": 0.1429,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 0.0
+        },
+        "correct_word_wrong_context": {
+          "Gold_Edits": 5,
+          "Correct_Fixes": 1,
+          "False_Changes": 0,
+          "Detection_Recall": 0.2,
+          "Correction_Accuracy": 0.2,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 0.2
+        },
+        "multiple_valid_corrections": {
+          "Gold_Edits": 6,
+          "Correct_Fixes": 2,
+          "False_Changes": 0,
+          "Detection_Recall": 0.3333,
+          "Correction_Accuracy": 0.3333,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 0.0
+        },
+        "correct": {
+          "Gold_Edits": 0,
+          "Correct_Fixes": 0,
+          "False_Changes": 0,
+          "Detection_Recall": 1.0,
+          "Correction_Accuracy": 1.0,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 1.0
+        }
+      }
+    },
+    "Strategy 1 (Spell -> Grammar)": {
+      "overall": {
+        "System": "Strategy 1 (Spell -> Grammar)",
+        "Gold_Edits": 36,
+        "Correct_Fixes": 25,
+        "False_Changes": 2,
+        "Detection_Recall": 0.8056,
+        "Correction_Accuracy": 0.6944,
+        "False_Correction_Rate": 0.0122,
+        "Sentence_Correctness": 0.6154
+      },
+      "by_category": {
+        "spelling_only": {
+          "Gold_Edits": 7,
+          "Correct_Fixes": 7,
+          "False_Changes": 1,
+          "Detection_Recall": 1.0,
+          "Correction_Accuracy": 1.0,
+          "False_Correction_Rate": 0.037,
+          "Sentence_Correctness": 0.75
+        },
+        "grammar_only": {
+          "Gold_Edits": 4,
+          "Correct_Fixes": 4,
+          "False_Changes": 0,
+          "Detection_Recall": 1.0,
+          "Correction_Accuracy": 1.0,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 1.0
+        },
+        "spelling_and_grammar": {
+          "Gold_Edits": 14,
+          "Correct_Fixes": 8,
+          "False_Changes": 1,
+          "Detection_Recall": 0.7857,
+          "Correction_Accuracy": 0.5714,
+          "False_Correction_Rate": 0.04,
+          "Sentence_Correctness": 0.2
+        },
+        "correct_word_wrong_context": {
+          "Gold_Edits": 5,
+          "Correct_Fixes": 2,
+          "False_Changes": 0,
+          "Detection_Recall": 0.6,
+          "Correction_Accuracy": 0.4,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 0.4
+        },
+        "multiple_valid_corrections": {
+          "Gold_Edits": 6,
+          "Correct_Fixes": 4,
+          "False_Changes": 0,
+          "Detection_Recall": 0.6667,
+          "Correction_Accuracy": 0.6667,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 0.5
+        },
+        "correct": {
+          "Gold_Edits": 0,
+          "Correct_Fixes": 0,
+          "False_Changes": 0,
+          "Detection_Recall": 1.0,
+          "Correction_Accuracy": 1.0,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 1.0
+        }
+      }
+    },
+    "Strategy 2 (Grammar -> Spell)": {
+      "overall": {
+        "System": "Strategy 2 (Grammar -> Spell)",
+        "Gold_Edits": 36,
+        "Correct_Fixes": 25,
+        "False_Changes": 0,
+        "Detection_Recall": 0.7778,
+        "Correction_Accuracy": 0.6944,
+        "False_Correction_Rate": 0.0,
+        "Sentence_Correctness": 0.6538
+      },
+      "by_category": {
+        "spelling_only": {
+          "Gold_Edits": 7,
+          "Correct_Fixes": 7,
+          "False_Changes": 0,
+          "Detection_Recall": 1.0,
+          "Correction_Accuracy": 1.0,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 1.0
+        },
+        "grammar_only": {
+          "Gold_Edits": 4,
+          "Correct_Fixes": 4,
+          "False_Changes": 0,
+          "Detection_Recall": 1.0,
+          "Correction_Accuracy": 1.0,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 1.0
+        },
+        "spelling_and_grammar": {
+          "Gold_Edits": 14,
+          "Correct_Fixes": 9,
+          "False_Changes": 0,
+          "Detection_Recall": 0.7857,
+          "Correction_Accuracy": 0.6429,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 0.4
+        },
+        "correct_word_wrong_context": {
+          "Gold_Edits": 5,
+          "Correct_Fixes": 2,
+          "False_Changes": 0,
+          "Detection_Recall": 0.6,
+          "Correction_Accuracy": 0.4,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 0.4
+        },
+        "multiple_valid_corrections": {
+          "Gold_Edits": 6,
+          "Correct_Fixes": 3,
+          "False_Changes": 0,
+          "Detection_Recall": 0.5,
+          "Correction_Accuracy": 0.5,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 0.25
+        },
+        "correct": {
+          "Gold_Edits": 0,
+          "Correct_Fixes": 0,
+          "False_Changes": 0,
+          "Detection_Recall": 1.0,
+          "Correction_Accuracy": 1.0,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 1.0
+        }
+      }
+    }
+  },
+  "external_tools": {
+    "LanguageTool (public API, top suggestion)": {
+      "overall": {
+        "System": "LanguageTool (public API, top suggestion)",
+        "Gold_Edits": 35,
+        "Correct_Fixes": 24,
+        "False_Changes": 0,
+        "Detection_Recall": 0.7714,
+        "Correction_Accuracy": 0.6857,
+        "False_Correction_Rate": 0.0,
+        "Sentence_Correctness": 0.6923
+      },
+      "by_category": {
+        "spelling_only": {
+          "Gold_Edits": 7,
+          "Correct_Fixes": 7,
+          "False_Changes": 0,
+          "Detection_Recall": 1.0,
+          "Correction_Accuracy": 1.0,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 1.0
+        },
+        "grammar_only": {
+          "Gold_Edits": 4,
+          "Correct_Fixes": 2,
+          "False_Changes": 0,
+          "Detection_Recall": 0.5,
+          "Correction_Accuracy": 0.5,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 0.5
+        },
+        "spelling_and_grammar": {
+          "Gold_Edits": 14,
+          "Correct_Fixes": 7,
+          "False_Changes": 0,
+          "Detection_Recall": 0.6429,
+          "Correction_Accuracy": 0.5,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 0.2
+        },
+        "correct_word_wrong_context": {
+          "Gold_Edits": 5,
+          "Correct_Fixes": 3,
+          "False_Changes": 0,
+          "Detection_Recall": 0.8,
+          "Correction_Accuracy": 0.6,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 0.6
+        },
+        "multiple_valid_corrections": {
+          "Gold_Edits": 5,
+          "Correct_Fixes": 5,
+          "False_Changes": 0,
+          "Detection_Recall": 1.0,
+          "Correction_Accuracy": 1.0,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 1.0
+        },
+        "correct": {
+          "Gold_Edits": 0,
+          "Correct_Fixes": 0,
+          "False_Changes": 0,
+          "Detection_Recall": 1.0,
+          "Correction_Accuracy": 1.0,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 1.0
+        }
+      }
+    },
+    "T5 GEC (vennify/t5-base-grammar-correction)": {
+      "overall": {
+        "System": "T5 GEC (vennify/t5-base-grammar-correction)",
+        "Gold_Edits": 36,
+        "Correct_Fixes": 31,
+        "False_Changes": 1,
+        "Detection_Recall": 0.9444,
+        "Correction_Accuracy": 0.8611,
+        "False_Correction_Rate": 0.0061,
+        "Sentence_Correctness": 0.8846
+      },
+      "by_category": {
+        "spelling_only": {
+          "Gold_Edits": 7,
+          "Correct_Fixes": 7,
+          "False_Changes": 0,
+          "Detection_Recall": 1.0,
+          "Correction_Accuracy": 1.0,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 1.0
+        },
+        "grammar_only": {
+          "Gold_Edits": 4,
+          "Correct_Fixes": 4,
+          "False_Changes": 0,
+          "Detection_Recall": 1.0,
+          "Correction_Accuracy": 1.0,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 1.0
+        },
+        "spelling_and_grammar": {
+          "Gold_Edits": 14,
+          "Correct_Fixes": 10,
+          "False_Changes": 0,
+          "Detection_Recall": 0.9286,
+          "Correction_Accuracy": 0.7143,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 0.6
+        },
+        "correct_word_wrong_context": {
+          "Gold_Edits": 5,
+          "Correct_Fixes": 4,
+          "False_Changes": 1,
+          "Detection_Recall": 0.8,
+          "Correction_Accuracy": 0.8,
+          "False_Correction_Rate": 0.0333,
+          "Sentence_Correctness": 0.8
+        },
+        "multiple_valid_corrections": {
+          "Gold_Edits": 6,
+          "Correct_Fixes": 6,
+          "False_Changes": 0,
+          "Detection_Recall": 1.0,
+          "Correction_Accuracy": 1.0,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 1.0
+        },
+        "correct": {
+          "Gold_Edits": 0,
+          "Correct_Fixes": 0,
+          "False_Changes": 0,
+          "Detection_Recall": 1.0,
+          "Correction_Accuracy": 1.0,
+          "False_Correction_Rate": 0.0,
+          "Sentence_Correctness": 1.0
+        }
+      }
+    }
+  }
+}
